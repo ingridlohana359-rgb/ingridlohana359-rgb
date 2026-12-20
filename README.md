@@ -1,39 +1,55 @@
-Olá, sou a Ingrid! 👋🧬
-​Sou graduanda em Ciências Biológicas e pesquisadora atuando na interseção entre biologia molecular, genômica e bioinformática.
-​Meu foco atual é a genômica computacional, transcriptômica e o desenvolvimento de pipelines de dados reprodutíveis. Gosto de transformar perguntas biológicas em análises computacionais estruturadas — e transformar soluções em ferramentas reutilizáveis.
-​ *O que eu faço*
-​Genômica e Bioinformática
-​Genômica Comparativa e Análise de Ortologia (RBH)
-​Transcriptômica e Perfil de Expressão Gênica
-​Pipelines de Vigilância Genômica e Análise de Dados do NCBI GEO
-​Bioinformática Estrutural e Visualização Biomolecular
-​Programação e Ciência de Dados
-​Python (Análise de Dados, Visualização e Scripting)
-​R e Bash / Shell Scripting
-​Ambientes Linux e Fluxos de Trabalho Reprodutíveis
-​Projetos de Bioinformática
-​Organizo meus projetos em duas categorias principais:
-​Análise de Dados e Pesquisa
-Projetos focados em responder perguntas biológicas usando conjuntos de dados transcriptômicos e genômicos:
-​Ver Análise de Ortologia (Projeto RBH): https://github.com/ingridlohana359-rgb/ANALISE-DE-ORTOLOGIA-RBH
-​Ver Análises Transcriptômicas e Fenótipos de Vigilância: https://github.com/ingridlohana359-rgb/ANALISES-TRANSCRIPTOMICAS-FENOTIPOS-DE-VIGILANCIA                                                                                                                                  Acesse ainda a publicação no congresso desse trabalho: https://ime.events/vii-conbracib/anais#trabalho/75543/analise-transcriptomica-fenotipos-de-vigilancia
-​Ver Estudo de Neuroplasticidade e Neuroinflamação : https://github.com/ingridlohana359-rgb/Modulacao-da-Neuroplasticidade-e-Neuroinflama-o-Por-Psilocibina-na-Depressao-Maior
-​Ferramentas e Pipelines Reutilizáveis
-Pipelines e fluxos de trabalho computacionais criados para automatizar tarefas recorrentes de bioinformática:
-​Ver Pipeline de Vigilância Genômica: https://github.com/ingridlohana359-rgb/GenomicSurveil-Pipeline
-​
-​Como eu aprendo
-​Acredito que a melhor forma de dominar a bioinformática é através da execução prática de projetos e da análise profunda de dados biológicos.
-​Integro ferramentas computacionais, documentação oficial, literatura científica e fluxos de trabalho automatizados para responder continuamente:
-​«Por que este método? Por que esses parâmetros? Quais são as premissas? Como os resultados biológicos devem ser interpretados?
-​Este GitHub serve tanto como portfólio profissional quanto como registro da minha jornada contínua de aprendizado.
-​Formação
-​Graduanda em Ciências Biológicas – Universidade de Uberaba (Uniube)
-​Experiência em biologia molecular, fluxos de trabalho ambientais, análise genômica e desenvolvimento de scripts em bioinformática.
-​Estudando Atualmente
-​Arquitetura Avançada de Pipelines Genômicos e Fluxos Escaláveis
-​Bioinformática Estrutural e Modelagem Macromolecular
-​Aplicações de Aprendizado de Máquina (Machine Learning) para Dados Biológicos
-​Vamos nos conectar?
-​Tenho muito interesse em me conectar com outros cientistas, pesquisadores e desenvolvedores nas áreas de bioinformática e biologia computacional.
-​LinkedIn: https://www.linkedin.com/in/ingrid-lohana-silveira-camargos-9a15621bb/
+# Hi, I'm Ingrid Lohana 🧬
+
+**Biological Sciences undergraduate · Aspiring computational biologist · Brazil**
+
+I am a Biological Sciences undergraduate (6th term) building my path toward a master's degree in Computational Biology and an international career in bioinformatics. My work sits at the intersection of biology and programming: I build reproducible pipelines to turn biological data into answers.
+
+## Research interests
+
+- **Genomics and comparative genomics** — orthology inference and genomic surveillance
+- **Transcriptomics** — gene expression analysis with public datasets (NCBI GEO)
+- **Cheminformatics** — virtual screening and drug-likeness assessment
+- **Reproducible research** — documented, testable pipelines that other people can run
+
+## Featured projects
+
+### 🧪 [Cheminformatics Virtual Screening Pipeline 2.0](https://github.com/ingridlohana359-rgb/Analises-quimioinformatica-2.0)
+Modular Python pipeline for advanced cheminformatics screening, with strict SMILES validation, ADMET properties (TPSA, QED, Veber rules) and automated Excel reports and dashboards. Built with RDKit and Pandas, with unit tests.
+
+### 🧬 [Transcriptomic Analysis of Hypervigilance Phenotypes](https://github.com/ingridlohana359-rgb/ANALISES-TRANSCRIPTOMICAS-FENOTIPOS-DE-VIGILANCIA)
+In silico transcriptomic analysis using public GEO data (GSE10718), identifying gene-expression signatures. Presented and published at a scientific congress (VII CONBRACIB), with a Colab notebook for reproducibility.
+
+📄 **Publication:** [DOI 10.51189/vii-conbracib/75543](https://doi.org/10.51189/vii-conbracib/75543) · [Congress proceedings](https://ime.events/vii-conbracib/anais#trabalho/75543/analise-transcriptomica-fenotipos-de-vigilancia)
+
+### 🔬 [Orthology Analysis with Reciprocal Best Hits](https://github.com/ingridlohana359-rgb/ANALISE-DE-ORTOLOGIA-RBH)
+Python + BLASTP pipeline to identify and visualize orthologs through Reciprocal Best Hits (RBH) across genomes.
+
+### 🌍 [GenomicSurveil Pipeline](https://github.com/ingridlohana359-rgb/GenomicSurveil-Pipeline)
+Modular genomic surveillance pipeline on Linux, integrating Python and Shell scripting.
+
+## Tools and technologies
+
+- **Languages:** Python, Bash
+- **Bioinformatics:** RDKit, BLASTP, NCBI GEO, SMILES/ADMET analysis
+- **Data:** Pandas, Jupyter Notebook, Google Colab
+- **Environment:** Linux, Git and GitHub
+
+## Currently
+
+- Completing my Biological Sciences degree
+- Studying programming, biology and scientific English every day
+- Doing group research with an organization of young researchers
+- Preparing for a master's in Computational Biology
+
+## Contact
+
+- GitHub: [@ingridlohana359-rgb](https://github.com/ingridlohana359-rgb)
+- LinkedIn: [Ingrid Lohana Silveira Camargos](https://www.linkedin.com/in/ingrid-lohana-silveira-camargos-9a15621bb)
+<!-- Add your other academic links here when you have them:
+- Lattes: http://lattes.cnpq.br/your-id
+- ORCID: https://orcid.org/0000-0000-0000-0000
+-->
+
+---
+
+*Open to research collaboration, mentorship and opportunities in computational biology and bioinformatics.*
